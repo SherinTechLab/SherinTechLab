@@ -1,0 +1,4 @@
+# Permanent canonical host redirects (www & http -> https://sherintech.cv)
+http://www.sherintech.cv/* https://sherintech.cv/:splat 301
+https://www.sherintech.cv/* https://sherintech.cv/:splat 301
+http://sherintech.cv/* https://sherintech.cv/:splat 301
